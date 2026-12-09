@@ -197,21 +197,25 @@ h2{
 }
 
 .bar.bar9::before{
-    width: calc(40% - 10px);
+    width: calc(50% - 10px);
 }
 
 .bar.bar10::before{
-    width: calc(40% - 10px);
+    width: calc(50% - 10px);
 }
 
 .bar.bar11::before{
-    width: calc(20% - 10px);
+    width: calc(80% - 10px);
 }
 
 .bar.bar12::before{
-    width: calc(20% - 10px);
+    width: calc(80% - 10px);
 }
 
 .bar.bar13::before{
     width: calc(20% - 10px);
+}
+
+.bar.bar13::before{
+    width: calc(50% - 10px);
 }

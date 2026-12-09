@@ -10,8 +10,8 @@ body {
     font-style: normal;
     min-height: 100vh;
     padding: 36px;
-    color: rgba(84, 15, 15, 0.85);
-    background-color: rgba(84, 15, 15, 0.85);
+    background-image: url(/imgs/background.jpeg);
+    background-size: cover;
 }
 
 
@@ -34,7 +34,7 @@ body {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
-    background-color: rgba(84, 15, 15, 0.85);
+    background-color: rgba(196, 86, 102, 0.4);
     padding: 8px 18px;
     border-radius: 30px;
     text-decoration: none;
@@ -52,7 +52,7 @@ body {
 .about-section,
 .hobbies-section,
 .pet-section {
-    background: rgba(84, 15, 15, 0.85);
+    background: rgba(196, 86, 102, 0.4);
     border-radius: 16px;
     padding: 2rem;
     margin: 1rem auto;
